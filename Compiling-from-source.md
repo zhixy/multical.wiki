@@ -28,4 +28,4 @@ After building successfully, you have to source the workspace setup to use Multi
 ```
 source ~/multical_workspace/devel/setup.bash
 ```
-Afterwards, you can excute the Multical commands, for example 
+Afterwards, you can excute the Multical commands, for example `multical_calibrate_sensors`
