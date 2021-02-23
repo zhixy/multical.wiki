@@ -11,4 +11,21 @@ please install them with Pip. Especially, [Open3D](http://www.open3d.org/) is us
 However, because ROS Melodic only supports python2, but the latest version of Open3D which supports python2 is 0.9.0,
 so please specify version when install Open3D with Pip like
 
-`pip install open3d==0.9.0`
+```
+pip install open3d==0.9.0
+```
+
+## 3. Build
+```
+mkdir -p ~/multical_workspace/src
+cd ~/kalibr_workspace/src
+git clone https://github.com/zhixy/multical.git
+cd ..
+catkin build -DCMAKE_BUILD_TYPE=Release
+```
+## 4. Run
+After building successfully, you have to source the workspace setup to use Multical
+```
+source ~/multical_workspace/devel/setup.bash
+```
+Afterwards, you can excute the Multical commands, for example 
