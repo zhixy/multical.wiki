@@ -24,3 +24,5 @@ As reference, the mount of tags of each families are given here, in case used nu
 * 't36h11' -- 587
 
 For example, if `--nx` is 6 and `--ny` is 7, and we choose 't36h11', then the available maximum of `--target-count` is `int(587/(6*7))=13`.
+
+For convenience, here is a group of [aprilgrid targets](https://drive.google.com/file/d/1GAJZLO6_qiIu4ZlrJ0iWDtYHM02No-O3/view?usp=sharing) with 6x6 tags whose size is 0.08m, and a corresponding [yaml file](https://drive.google.com/file/d/18S_qrNszlUxtl94eU-uIIPt4sLrAnzbS/view?usp=sharing), which could be utilized when running `multical_calibrate_sensors`. Remember to revise the field 'numberTargets' to the real number of targets when calibration.
