@@ -6,12 +6,3 @@ The entrance of Multical is `multical_calibrate_sensors`, which has several argu
 1. **--targets**, mandatory, yaml files holding the parameters of the calibration targets;
 1. **--reference-sensor**, mandatory, the sensor as the reference coordinate system, cam0 or imu0;
 1. other arguments, excute `multical_calibrate_sensors --help` to learn the details.
-
-An example for IMU-cameras-LiDARs calibration:
-```
-multical_calibrate_sensors --bag my_rosbag.bag --imus imu.yaml --cams camchain.yaml --lidars lidar.yaml --target aprilgrid.yaml --reference-sensor cam0
-```
-An example for cameras-LiDARs calibration:
-```
-multical_calibrate_sensors --bag my_rosbag.bag --cams camchain.yaml --lidars lidar.yaml --target aprilgrid.yaml --reference-sensor cam0
-```
