@@ -6,3 +6,5 @@ The entrance of Multical is `multical_calibrate_sensors`, which has several argu
 1. **--targets**, mandatory, yaml files holding the parameters of the calibration targets;
 1. **--reference-sensor**, mandatory, the sensor as the reference coordinate system, cam0 or imu0;
 1. other arguments, excute `multical_calibrate_sensors --help` to learn the details.
+
+Here is an [example data](https://drive.google.com/drive/folders/19Gm0JonlTn7TjFn0OXlriiU5I0j3US8k?usp=sharing) for trying `multical_calibrate_sensors`.
